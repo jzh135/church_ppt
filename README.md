@@ -20,6 +20,24 @@ This creates:
 
 Fill the input files, then ask Codex to update the copied deck. Codex should follow `AGENTS.md`, keep the PowerPoint template style, use BibleGateway `CUVMPT` for Bible text, use Christian Study Life Hymns unless lyrics are provided, and make all slide text Traditional Chinese.
 
+## Current PowerPoint Template
+
+`template.pptx` contains 24 editable sample slides in the approved 4:3, burgundy-and-gold design with Microsoft JhengHei. Duplicate the closest sample, replace its placeholders, and arrange the deck according to the new service agenda.
+
+| Content | Template slides |
+| --- | --- |
+| Cover, silent prayer, call to worship | 1–3 |
+| Scripture with two verses, three verses, or one long verse | 4, 17, 20 |
+| Unnumbered or numbered hymn title | 5, 9 |
+| Verse or chorus lyrics | 6, 10 |
+| Public prayer and Lord's Prayer | 7–8 |
+| Welcome, multiple announcements on one slide, longer announcement, prayer focus | 11–14 |
+| Pastoral prayer and Scripture reading cues | 15–16 |
+| Sermon title and outline | 18–19 |
+| Response cue, doxology, blessing, closing silent prayer | 21–24 |
+
+Slide 3 keeps `宣召` and `會眾起立` centered. Slide 12 shows two numbered announcements in separate paragraphs. Slide 13 shows one longer announcement. Use the bulletin DOCX wording and order, and group consecutive items when they fit at the template's text size. Both announcement samples use the expanded body area without a title or divider. Slide 22 uses the regular hymn lyric design. The Lord's Prayer and doxology contain the approved text. Select those pages when the week's service agenda calls for them.
+
 ## Using Raw Input Documents
 
 Put any unprocessed materials in `inputs/<service-date>/raw/`. This can include `.pptx`, `.docx`, `.pdf`, `.txt`, images, screenshots, or previous decks.

@@ -14,16 +14,20 @@ This repository is a light Codex workspace for building church presentation slid
 ## Template Fidelity Rules
 
 - Build the final PPTX from duplicated/copied slides in `template.pptx`; raw/source PPTX files are content sources only and must not define the final style.
+- Use the current sample slides by purpose as listed in `README.md`. Replace the sample text and numbers, set the order from the service agenda, and omit unused samples from the final deck.
 - For each new slide, choose the closest existing template slide type before editing text:
   - cover slide
   - centered service-action slide, such as silent prayer, call to worship, prayer, reading, sermon, response, blessing
   - scripture passage slide
+  - Lord's Prayer slide
   - hymn title slide
   - hymn lyric slide
+  - doxology slide in the same format as hymn lyrics
   - announcement slide
   - sermon title or sermon outline slide
 - Do not create new blank slides, new text boxes, or ad hoc shapes for normal service content when a template slide type already exists.
 - Preserve all existing template geometry and styling: slide size, backgrounds, shape positions, margins, line spacing, paragraph alignment, fonts, font sizes, bold settings, colors, fills, and line styles.
+- Match each sample's divider treatment. The centered `宣召` page has no divider. Announcement pages use the expanded body area without a divider.
 - When editing PPTX XML directly, clone the existing template paragraph/run structure and replace text only. Do not rebuild paragraphs/runs from scratch, because that can lose centering, font, color, and bold formatting.
 - When using PowerPoint automation, duplicate the matching template slide first, then replace text inside the existing template shapes/placeholders.
 - Source/provenance text belongs in `outputs/<service-date>-fact-check.md`, not on worship slides, unless the user explicitly asks for visible source text.
@@ -38,6 +42,7 @@ This repository is a light Codex workspace for building church presentation slid
   - leave unused author/composer/source lines blank instead of adding visible source labels
 - Hymn lyric slides must use the centered lyric template format. Split long songs across additional duplicated lyric slides rather than shrinking text, changing alignment, or crowding a slide.
 - Announcement slides must use the announcement template format with the template title shape and body shape. Do not turn announcement pages into centered lyric/title slides.
+- When the bulletin DOCX supplies announcement copy, project it verbatim in the original order, including list numbering, wording, spelling, punctuation, and spaces. Group consecutive items on one slide when they fit at the template text size and spacing. Use line breaks and page breaks for fit. Keep announcement pages free of titles, dividers, and added labels or continuation text. The separate `歡迎與報告` cue and prayer focus keep their own template formats.
 - Scripture slides must use the scripture template format with the reference as the heading and the verse text below it.
 - Sermon section slides may show the sermon point and passage reference, but every Bible passage cited by the sermon outline or raw sermon slides must also appear nearby with the full verified Bible text, not only a reference/title.
 - If the sermon raw files cite a Bible reference in abbreviated form, resolve it to the full book/chapter/verse, verify it from BibleGateway `CUVMPT`, and place the full Traditional Chinese text on scripture slides.
